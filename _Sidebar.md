@@ -9,4 +9,5 @@
 
 [home]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
 
-[home]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
+[stdsearch]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
+[instantsearch]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
