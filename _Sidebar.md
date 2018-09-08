@@ -2,6 +2,8 @@
 * [Home][home]
 
 ### Searching
+* [Standard Search][stdsearch]
+* [Instant Search][instantsearch]
 
 ### DJ Horsify
 
