@@ -26,4 +26,4 @@
 
 
 [queue]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Queue
-[turntableview]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
+[turntableview]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Media_Turntable
