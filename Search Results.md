@@ -1,8 +1,3 @@
-### SEARCH RESULTS ###
-
-----------
-
-
 ![](img/SearchResults.jpg)
 
 
