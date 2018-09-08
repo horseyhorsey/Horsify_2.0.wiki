@@ -7,11 +7,23 @@
 * [Instant Search][instantsearch]
 * [Search Results][searchresults]
 
+### Media control
+
+* [Queue][queue]
+* [Turntable][turntableview]
+
+
 ### DJ Horsify
+
+
 
 [home]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
 
-[atozsearch]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
-[stdsearch]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
-[instantsearch]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
-[searchresults]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
+[atozsearch]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Search_A-Z
+[stdsearch]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Search_Standard
+[instantsearch]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Search_Instant
+[searchresults]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Search_Results
+
+
+[queue]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Queue
+[turntableview]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
