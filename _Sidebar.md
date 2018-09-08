@@ -8,3 +8,5 @@
 ### DJ Horsify
 
 [home]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
+
+[home]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
