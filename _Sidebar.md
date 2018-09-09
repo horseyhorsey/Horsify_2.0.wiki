@@ -26,6 +26,10 @@
 
 * [DJ Horsify][djhorsify]
 
+### Playlists
+
+* [Playlists][playlists]
+
 
 
 [home]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
@@ -47,3 +51,6 @@
 
 
 [djhorsify]: https://github.com/horseyhorsey/Horsify_2.0/wiki/DJ_Horsify
+
+
+[playlists]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Playlists
