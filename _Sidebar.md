@@ -5,6 +5,10 @@
 
 * [Importing][importer]
 
+### Side Menu
+
+* [Side Menu][sidemenu]
+
 ### Searching
 * [A-Z][atozsearch]
 * [Standard Search][stdsearch]
@@ -25,6 +29,9 @@
 [home]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
 
 [importer]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Import
+
+
+[sidemenu]: https://github.com/horseyhorsey/Horsify_2.0/wiki/SideMenu
 
 [atozsearch]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Search_A-Z
 [stdsearch]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Search_Standard
