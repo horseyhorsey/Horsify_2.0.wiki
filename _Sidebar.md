@@ -13,6 +13,7 @@
 
 ### Media control
 
+* [PlayingBar][playingbar]
 * [Queue][queue]
 * [Turntable][turntableview]
 
@@ -31,5 +32,6 @@
 [searchresults]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Search_Results
 
 
+[playingbar]: https://github.com/horseyhorsey/Horsify_2.0/wiki/PlayingBar
 [queue]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Queue
 [turntableview]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Media_Turntable
