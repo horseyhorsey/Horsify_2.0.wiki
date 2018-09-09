@@ -24,6 +24,8 @@
 
 ### DJ Horsify
 
+* [DJ Horsify][djhorsify]
+
 
 
 [home]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Home
@@ -42,3 +44,6 @@
 [playingbar]: https://github.com/horseyhorsey/Horsify_2.0/wiki/PlayingBar
 [queue]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Queue
 [turntableview]: https://github.com/horseyhorsey/Horsify_2.0/wiki/Media_Turntable
+
+
+[djhorsify]: https://github.com/horseyhorsey/Horsify_2.0/wiki/DJ_Horsify
